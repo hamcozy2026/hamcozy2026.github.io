@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>hamcozy – Watch Roborovski Hamsters</title>
     <meta name="description" content="hamcozy: a relaxing app for quietly watching three Roborovski hamsters in a cozy 3D cage." />
+    <meta name="apple-itunes-app" content="app-id=6844965740" />
     <meta property="og:title" content="hamcozy" />
     <meta property="og:description" content="A relaxing app for quietly watching three Roborovski hamsters" />
     <meta property="og:image" content="https://hamcozy2026.github.io/icon.png" />
@@ -22,7 +23,9 @@
       .brand h1 { margin: 0; font-size: 34px; letter-spacing: -0.5px; }
       .lead { font-size: 21px; font-weight: 650; margin: 0 0 10px; word-break: keep-all; }
       .sub { color: var(--muted); margin: 0 0 22px; word-break: keep-all; }
-      .badge { display: inline-block; padding: 10px 18px; border-radius: 12px; background: var(--card); border: 1px solid rgba(255, 255, 255, 0.12); color: var(--muted); font-size: 14px; }
+      .store { display: inline-flex; align-items: center; gap: 10px; padding: 11px 20px; border-radius: 12px; background: var(--text); color: #1b1814; font-size: 16px; font-weight: 650; text-decoration: none; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35); transition: transform 0.15s ease; }
+      .store:hover { transform: translateY(-1px); }
+      .store svg { width: 20px; height: 20px; fill: currentColor; }
       .phone { position: relative; width: 320px; aspect-ratio: 584 / 1264; border-radius: 44px; padding: 10px; background: #0d0b09; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55), inset 0 0 0 2px #3a332b; }
       .phone video { width: 100%; height: 100%; object-fit: cover; border-radius: 35px; display: block; background: #2a241d; }
       .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 64px 0 24px; }
@@ -47,7 +50,7 @@
           <div class="brand"><img src="icon.png" alt="hamcozy icon" /><h1>hamcozy</h1></div>
           <p class="lead">Sit back and watch three tiny Roborovski hamsters live their day in a cozy glass cage.</p>
           <p class="sub">Hodu, Maru and Dubu run on the wheel, nibble their food, take sand baths and explore the clear tunnels. The camera takes turns following each hamster on its own, so all you have to do is leave it on.</p>
-          <span class="badge">Coming soon to the App Store</span>
+          <a class="store" href="https://apps.apple.com/app/hamcozy/id6844965740"><svg viewBox="0 0 384 512" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>Download on the App Store</a>
         </div>
         <div class="phone">
           <video src="demo.mp4" poster="poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="hamcozy 30-second demo video"></video>
