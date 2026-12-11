@@ -1,1 +1,0 @@
-import{u as e}from"./index-DGeq-o2Y.js";var t=class extends e{async show(e){}async hide(e){}};export{t as SplashScreenWeb};
