@@ -25,6 +25,9 @@
       .sub { color: var(--muted); margin: 0 0 22px; word-break: keep-all; }
       .store { display: inline-block; line-height: 0; }
       .store img { height: 54px; width: auto; display: block; }
+      .ctas { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+      .web { display: inline-flex; align-items: center; gap: 8px; height: 54px; padding: 0 22px; border-radius: 12px; background: var(--accent); color: #2a1d0e; font-size: 17px; font-weight: 650; text-decoration: none; white-space: nowrap; transition: background .2s; }
+      .web:hover { background: #f1c682; }
       .phone { position: relative; width: 320px; aspect-ratio: 584 / 1264; border-radius: 44px; padding: 10px; background: #0d0b09; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55), inset 0 0 0 2px #3a332b; }
       .phone video { width: 100%; height: 100%; object-fit: cover; border-radius: 35px; display: block; background: #2a241d; }
       .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 64px 0 24px; }
@@ -37,6 +40,7 @@
       @media (max-width: 760px) {
         main { padding-top: 32px; }
         .hero { grid-template-columns: 1fr; gap: 32px; justify-items: center; text-align: center; }
+        .ctas { justify-content: center; }
         .brand { justify-content: center; }
         .phone { width: min(300px, 80vw); }
       }
@@ -49,7 +53,10 @@
           <div class="brand"><img src="icon.png" alt="hamcozy icon" /><h1>hamcozy</h1></div>
           <p class="lead">Sit back and watch three tiny Roborovski hamsters live their day in a cozy glass cage.</p>
           <p class="sub">Hodu, Maru and Dubu run on the wheel, nibble their food, take sand baths and explore the clear tunnels. The camera takes turns following each hamster on its own, so all you have to do is leave it on.</p>
-          <a class="store" href="https://apps.apple.com/app/hamcozy/id6844965740"><img src="app-store-badge.svg" alt="Download on the App Store" /></a>
+          <div class="ctas">
+            <a class="store" href="https://apps.apple.com/app/hamcozy/id6844965740"><img src="app-store-badge.svg" alt="Download on the App Store" /></a>
+            <a class="web" href="/web/">▶ Watch in your browser</a>
+          </div>
         </div>
         <div class="phone">
           <video src="demo.mp4" poster="poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="hamcozy 30-second demo video"></video>
