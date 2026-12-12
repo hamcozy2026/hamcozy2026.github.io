@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/web-DFOyZUzT.js","assets/dist-BtfAZAro.js"])))=>i.map(i=>d[i]);
+import{r as e}from"./dist-BtfAZAro.js";import{t}from"./preload-helper-BBxho17v.js";var n=e(`SplashScreen`,{web:()=>t(()=>import(`./web-DFOyZUzT.js`).then(e=>new e.SplashScreenWeb),__vite__mapDeps([0,1]))});export{n as SplashScreen};
